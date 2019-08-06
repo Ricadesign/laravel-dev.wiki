@@ -89,12 +89,10 @@
     
     ```html
     @extends('layouts.app')
-    @section('title')
-        HOME TITLE
-    @endsection
+    @section('title', 'Rica Web Page')
     @section('content')
     <div>
-        HOME CONTENT
+       HOME CONTENT
     </div>
     @endsection
     ```
