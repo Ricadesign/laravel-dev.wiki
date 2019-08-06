@@ -2,7 +2,7 @@
 > Dins la carpeta Sites:
 
 ```sh
-$ composer create-project --prefer-dis laravel/laravel ProjectName
+$ composer create-project --prefer-dist laravel/laravel ProjectName
 ```
 
 ```sh
