@@ -7,13 +7,7 @@ $ composer create-project --prefer-dist laravel/laravel ProjectName
 
 ```sh
 $ git init
-```
-
-```sh
 $ git add .
-```
-
-```sh
 $ git commit -m "Initial Commit"
 ```
 
